@@ -1,0 +1,395 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MYBIKE — discover your perfect city ride."
+    />
+    <title>MYBIKE</title>
+
+    <link rel="icon" type="image/svg+xml" href="/layout_landing-page/assets/Logo-DgV43lEY.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/layout_landing-page/assets/index-D80y_wqI.js"></script>
+    <link rel="stylesheet" crossorigin href="/layout_landing-page/assets/index-BsZoqjNm.css">
+  </head>
+
+  <body>
+    <main>
+      <nav
+        class="menu-overlay"
+        id="site-menu"
+        aria-label="Main navigation"
+        hidden
+      >
+        <div class="menu-overlay__header">
+          <a class="menu-overlay__logo" href="#top" aria-label="MYBIKE home">
+            <img src="data:image/svg+xml,%3csvg%20width='187'%20height='56'%20viewBox='0%200%20187%2056'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M42.3067%205.20075V42.0788H33.2068V19.9625L24.8518%2042.0788H17.508L9.09993%2019.9099V42.0788H0V5.20075H10.7496L21.2332%2030.7317L31.6103%205.20075H42.3067Z'%20fill='%231D1D1D'/%3e%3cpath%20d='M77.9364%2012.7655L59.3108%2056H49.5191L56.3307%2041.0807L44.2507%2012.7655H54.415L61.2798%2031.0994L68.0915%2012.7655H77.9364Z'%20fill='%231D1D1D'/%3e%3cpath%20d='M102.597%2023.167C104.761%2023.6223%20106.499%2024.6904%20107.812%2026.3715C109.124%2028.0175%20109.781%2029.9087%20109.781%2032.045C109.781%2035.127%20108.681%2037.5785%20106.481%2039.3996C104.317%2041.1857%20101.284%2042.0788%2097.3814%2042.0788H79.9798V5.20075H96.7961C100.592%205.20075%20103.554%206.05879%20105.683%207.77486C107.847%209.49093%20108.929%2011.8199%20108.929%2014.7617C108.929%2016.9331%20108.344%2018.7367%20107.173%2020.1726C106.038%2021.6085%20104.512%2022.6066%20102.597%2023.167ZM89.0797%2020.1201H95.0399C96.53%2020.1201%2097.6653%2019.8049%2098.4458%2019.1745C99.2617%2018.5091%2099.6697%2017.546%2099.6697%2016.2852C99.6697%2015.0244%2099.2617%2014.0613%2098.4458%2013.3959C97.6653%2012.7305%2096.53%2012.3978%2095.0399%2012.3978H89.0797V20.1201ZM95.785%2034.8293C97.3105%2034.8293%2098.4812%2034.4966%2099.2972%2033.8311C100.149%2033.1307%20100.574%2032.1326%20100.574%2030.8368C100.574%2029.541%20100.131%2028.5253%2099.244%2027.7899C98.3925%2027.0544%2097.204%2026.6867%2095.6785%2026.6867H89.0797V34.8293H95.785Z'%20fill='%231D1D1D'/%3e%3cpath%20d='M118.388%209.71857C116.792%209.71857%20115.479%209.26329%20114.45%208.35272C113.457%207.40713%20112.96%206.25141%20112.96%204.88556C112.96%203.48468%20113.457%202.32896%20114.45%201.41839C115.479%200.472796%20116.792%200%20118.388%200C119.949%200%20121.226%200.472796%20122.22%201.41839C123.248%202.32896%20123.763%203.48468%20123.763%204.88556C123.763%206.25141%20123.248%207.40713%20122.22%208.35272C121.226%209.26329%20119.949%209.71857%20118.388%209.71857ZM122.911%2012.7655V42.0788H113.811V12.7655H122.911Z'%20fill='%231D1D1D'/%3e%3cpath%20d='M149.918%2042.0788L137.359%2025.7936V42.0788H128.259V5.20075H137.359V21.3809L149.811%205.20075H160.508L146.033%2023.272L161.04%2042.0788H149.918Z'%20fill='%231D1D1D'/%3e%3cpath%20d='M173.217%2012.3978V19.8574H185.404V26.7917H173.217V34.8818H187V42.0788H164.117V5.20075H187V12.3978H173.217Z'%20fill='%231D1D1D'/%3e%3c/svg%3e" alt="MYBIKE" />
+          </a>
+
+          <button
+            class="menu-overlay__close"
+            type="button"
+            aria-label="Close menu"
+          >
+            <img src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M25.5925%208.55623C26.1859%207.96292%2026.1859%207.00097%2025.5925%206.40766C24.9992%205.81435%2024.0373%205.81435%2023.444%206.40766L16.0002%2013.8515L8.55635%206.40766C7.96304%205.81435%207.00109%205.81435%206.40778%206.40766C5.81447%207.00097%205.81447%207.96292%206.40778%208.55623L13.8516%2016L6.40778%2023.4439C5.81447%2024.0372%205.81447%2024.9991%206.40778%2025.5924C7.00109%2026.1857%207.96304%2026.1857%208.55635%2025.5924L16.0002%2018.1486L23.444%2025.5924C24.0373%2026.1857%2024.9992%2026.1857%2025.5925%2025.5924C26.1859%2024.9991%2026.1859%2024.0372%2025.5925%2023.4438L18.1487%2016L25.5925%208.55623Z'%20fill='%231D1D1D'/%3e%3c/svg%3e" alt="" />
+          </button>
+        </div>
+
+        <div class="menu-overlay__items">
+          <a class="menu-overlay__link" href="#top">Home</a>
+          <a class="menu-overlay__link" href="#move-free">About Us</a>
+          <a class="menu-overlay__link" href="#compare">Compare Bikes</a>
+          <a class="menu-overlay__link" href="#details">Details</a>
+          <a class="menu-overlay__link" href="#contacts">Contacts</a>
+        </div>
+
+        <img
+          class="menu-overlay__cursor"
+          src="data:image/svg+xml,%3csvg%20width='32'%20height='36'%20viewBox='0%200%2032%2036'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20filter='url(%23filter0_d_41317_82)'%3e%3cpath%20d='M9.3335%2026.7475V5.41418L25.3335%2021.4142H16.0002L9.3335%2028.0809V26.7475Z'%20fill='%231D1D1D'%20stroke-width='2'%20stroke-linecap='square'%20stroke='%231D1D1D'/%3e%3c/g%3e%3cdefs%3e%3cfilter%20id='filter0_d_41317_82'%20x='-4'%20y='-2.91919'%20width='40'%20height='40'%20filterUnits='userSpaceOnUse'%20color-interpolation-filters='sRGB'%3e%3cfeFlood%20flood-opacity='0'%20result='BackgroundImageFix'/%3e%3cfeColorMatrix%20in='SourceAlpha'%20type='matrix'%20values='0%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%20127%200'%20result='hardAlpha'/%3e%3cfeOffset%20dy='1'/%3e%3cfeGaussianBlur%20stdDeviation='2'/%3e%3cfeColorMatrix%20type='matrix'%20values='0%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200%200.25%200'/%3e%3cfeBlend%20mode='normal'%20in2='BackgroundImageFix'%20result='effect1_dropShadow_41317_82'/%3e%3cfeBlend%20mode='normal'%20in='SourceGraphic'%20in2='effect1_dropShadow_41317_82'%20result='shape'/%3e%3c/filter%3e%3c/defs%3e%3c/svg%3e"
+          alt=""
+        />
+
+        <a class="menu-overlay__phone" href="tel:+12345555555">
+          +1 234 5555-55-55
+        </a>
+
+        <a class="menu-overlay__test-ride" href="#contacts">
+          Book a test ride
+        </a>
+      </nav>
+
+      <section class="hero" id="top">
+        <header class="header">
+          <a class="header__logo" href="#top" aria-label="MYBIKE home">
+            <img src="data:image/svg+xml,%3csvg%20width='187'%20height='56'%20viewBox='0%200%20187%2056'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M42.3067%205.20075V42.0788H33.2068V19.9625L24.8518%2042.0788H17.508L9.09993%2019.9099V42.0788H0V5.20075H10.7496L21.2332%2030.7317L31.6103%205.20075H42.3067Z'%20fill='white'/%3e%3cpath%20d='M77.9364%2012.7655L59.3108%2056H49.5191L56.3307%2041.0807L44.2507%2012.7655H54.415L61.2798%2031.0994L68.0915%2012.7655H77.9364Z'%20fill='white'/%3e%3cpath%20d='M102.597%2023.167C104.761%2023.6223%20106.499%2024.6904%20107.812%2026.3715C109.124%2028.0175%20109.781%2029.9087%20109.781%2032.045C109.781%2035.127%20108.681%2037.5785%20106.481%2039.3996C104.317%2041.1857%20101.284%2042.0788%2097.3814%2042.0788H79.9798V5.20075H96.7961C100.592%205.20075%20103.554%206.05879%20105.683%207.77486C107.847%209.49093%20108.929%2011.8199%20108.929%2014.7617C108.929%2016.9331%20108.344%2018.7367%20107.173%2020.1726C106.038%2021.6085%20104.512%2022.6066%20102.597%2023.167ZM89.0797%2020.1201H95.0399C96.53%2020.1201%2097.6653%2019.8049%2098.4458%2019.1745C99.2617%2018.5091%2099.6697%2017.546%2099.6697%2016.2852C99.6697%2015.0244%2099.2617%2014.0613%2098.4458%2013.3959C97.6653%2012.7305%2096.53%2012.3978%2095.0399%2012.3978H89.0797V20.1201ZM95.785%2034.8293C97.3105%2034.8293%2098.4812%2034.4966%2099.2972%2033.8311C100.149%2033.1307%20100.574%2032.1326%20100.574%2030.8368C100.574%2029.541%20100.131%2028.5253%2099.244%2027.7899C98.3925%2027.0544%2097.204%2026.6867%2095.6785%2026.6867H89.0797V34.8293H95.785Z'%20fill='white'/%3e%3cpath%20d='M118.388%209.71857C116.792%209.71857%20115.479%209.26329%20114.45%208.35272C113.457%207.40713%20112.96%206.25141%20112.96%204.88556C112.96%203.48468%20113.457%202.32896%20114.45%201.41839C115.479%200.472796%20116.792%200%20118.388%200C119.949%200%20121.226%200.472796%20122.22%201.41839C123.248%202.32896%20123.763%203.48468%20123.763%204.88556C123.763%206.25141%20123.248%207.40713%20122.22%208.35272C121.226%209.26329%20119.949%209.71857%20118.388%209.71857ZM122.911%2012.7655V42.0788H113.811V12.7655H122.911Z'%20fill='white'/%3e%3cpath%20d='M149.918%2042.0788L137.359%2025.7936V42.0788H128.259V5.20075H137.359V21.3809L149.811%205.20075H160.508L146.033%2023.272L161.04%2042.0788H149.918Z'%20fill='white'/%3e%3cpath%20d='M173.217%2012.3978V19.8574H185.404V26.7917H173.217V34.8818H187V42.0788H164.117V5.20075H187V12.3978H173.217Z'%20fill='white'/%3e%3c/svg%3e" alt="MYBIKE" />
+          </a>
+
+          <div class="header__actions">
+            <a class="header__phone-number" href="tel:+12345555555">
+              +1 234 555-55-55
+            </a>
+
+            <a
+              class="header__phone-link"
+              href="tel:+12345555555"
+              aria-label="Call +1 234 555-55-55"
+            >
+              <img src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20clip-path='url(%23clip0_41317_194)'%3e%3cpath%20d='M26.68%2020.5067C25.04%2020.5067%2023.4533%2020.24%2021.9733%2019.76C21.5067%2019.6%2020.9867%2019.72%2020.6267%2020.08L18.5333%2022.7067C14.76%2020.9067%2011.2267%2017.5067%209.34667%2013.6L11.9467%2011.3867C12.3067%2011.0133%2012.4133%2010.4933%2012.2667%2010.0267C11.7733%208.54667%2011.52%206.96%2011.52%205.32C11.52%204.6%2010.92%204%2010.2%204H5.58667C4.86667%204%204%204.32%204%205.32C4%2017.7067%2014.3067%2028%2026.68%2028C27.6267%2028%2028%2027.16%2028%2026.4267V21.8267C28%2021.1067%2027.4%2020.5067%2026.68%2020.5067Z'%20fill='white'/%3e%3c/g%3e%3cdefs%3e%3cclipPath%20id='clip0_41317_194'%3e%3crect%20width='32'%20height='32'%20fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e" alt="" />
+            </a>
+
+            <button
+              class="header__menu-button"
+              type="button"
+              aria-label="Open menu"
+              aria-expanded="false"
+              aria-controls="site-menu"
+            >
+              <img src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cg%20clip-path='url(%23clip0_41317_195)'%3e%3cpath%20d='M4%2022.6667C4%2023.403%204.59695%2024%205.33333%2024H26.6667C27.403%2024%2028%2023.403%2028%2022.6667C28%2021.9303%2027.403%2021.3333%2026.6667%2021.3333H5.33333C4.59695%2021.3333%204%2021.9303%204%2022.6667ZM4%2016C4%2016.7364%204.59695%2017.3333%205.33333%2017.3333H26.6667C27.403%2017.3333%2028%2016.7364%2028%2016C28%2015.2636%2027.403%2014.6667%2026.6667%2014.6667H5.33333C4.59695%2014.6667%204%2015.2636%204%2016ZM5.33333%208C4.59695%208%204%208.59695%204%209.33333C4%2010.0697%204.59695%2010.6667%205.33333%2010.6667H26.6667C27.403%2010.6667%2028%2010.0697%2028%209.33333C28%208.59695%2027.403%208%2026.6667%208H5.33333Z'%20fill='white'/%3e%3c/g%3e%3cdefs%3e%3cclipPath%20id='clip0_41317_195'%3e%3crect%20width='32'%20height='32'%20fill='white'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e" alt="" />
+            </button>
+          </div>
+        </header>
+
+        <h1 class="hero__title">Take the Streets</h1>
+      </section>
+
+      <section class="move-free" id="move-free">
+        <h2 class="move-free__title">Move Free</h2>
+
+        <p class="move-free__description">
+          Shift your ride, not gears. Find the fastest way to move in the city
+          as the bike adapts intuitively to power the speed you need.
+        </p>
+      </section>
+
+      <section class="compare" id="compare">
+        <h2 class="compare__title">Compare Bikes</h2>
+
+        <div class="compare__list">
+          <article class="bike-card">
+            <a
+              class="bike-card__image-link"
+              href="/src/images/Screenshot%202022-01-14%20at%2011.12%201.webp"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Sporty 4 bicycle image"
+            >
+              <img
+                class="bike-card__image"
+                src="/layout_landing-page/assets/Screenshot%202022-01-14%20at%2011.12%201-DtFvvLde.webp"
+                alt="Sporty 4 bicycle"
+                loading="lazy"
+              />
+            </a>
+
+            <h3 class="bike-card__title">Sporty 4</h3>
+            <p class="bike-card__description">
+              The iconic frame brought to a new performance height as a sporty,
+              active ride.
+            </p>
+            <p class="bike-card__price">$ 2 590</p>
+          </article>
+
+          <article class="bike-card">
+            <a
+              class="bike-card__image-link"
+              href="/src/images/Screenshot%202022-01-14%20at%2011.12%202.webp"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Ride in town ST bicycle image"
+            >
+              <img
+                class="bike-card__image"
+                src="/layout_landing-page/assets/Screenshot%202022-01-14%20at%2011.12%202-B6uzlhDX.webp"
+                alt="Ride in town ST bicycle"
+                loading="lazy"
+              />
+            </a>
+
+            <h3 class="bike-card__title">Ride in town ST</h3>
+            <p class="bike-card__description">
+              An open frame for an upright riding position as the most
+              comfortable ride in town.
+            </p>
+            <p class="bike-card__price">$ 2 590</p>
+          </article>
+
+          <article class="bike-card">
+            <a
+              class="bike-card__image-link"
+              href="/src/images/Screenshot%202022-01-14%20at%2011.12%203.webp"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Agile ride 3 bicycle image"
+            >
+              <img
+                class="bike-card__image"
+                src="/layout_landing-page/assets/Screenshot%202022-01-14%20at%2011.12%203-V-WCz7JB.webp"
+                alt="Agile ride 3 bicycle"
+                loading="lazy"
+              />
+            </a>
+
+            <h3 class="bike-card__title">Agile ride 3</h3>
+            <p class="bike-card__description">
+              The lightweight frame that has earned its street tread as a
+              sleek, agile ride.
+            </p>
+            <p class="bike-card__price">$ 2 090</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="details" id="details">
+        <h2 class="details__title">The Details</h2>
+
+        <div class="details__row details__row--first">
+          <a
+            class="details__image-link"
+            href="/src/images/Image.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open automatic unlock feature image"
+          >
+            <img
+              src="/layout_landing-page/assets/Image-DNwbGbv2.webp"
+              alt="MYBIKE automatic unlock feature"
+              loading="lazy"
+            />
+          </a>
+
+          <a
+            class="details__image-link"
+            href="/src/images/image%208.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open bicycle detail image"
+          >
+            <img
+              src="data:image/webp;base64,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"
+              alt="MYBIKE bicycle detail"
+              loading="lazy"
+            />
+          </a>
+        </div>
+
+        <div class="details__copy">
+          <h3 class="details__copy-title">Auto Unlock</h3>
+          <p class="details__copy-description">
+            The app senses when you're nearby to unlock automatically. GPS
+            tracking so you know where your bike is and can track it anytime.
+          </p>
+        </div>
+
+        <div class="details__row details__row--second">
+          <a
+            class="details__image-link"
+            href="/src/images/image%209.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open removable battery image"
+          >
+            <img
+              src="/layout_landing-page/assets/image%209-D7Cv3Wn1.webp"
+              alt="MYBIKE removable battery"
+              loading="lazy"
+            />
+          </a>
+
+          <a
+            class="details__image-link"
+            href="/src/images/image%207.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open integrated lights image"
+          >
+            <img
+              src="/layout_landing-page/assets/image%207-lZxr0Un5.webp"
+              alt="MYBIKE integrated lights"
+              loading="lazy"
+            />
+          </a>
+        </div>
+
+        <div class="details__copy">
+          <h3 class="details__copy-title">Range &amp; Integrated lights</h3>
+          <p class="details__copy-description">
+            The removable battery has up to 70km battery autonomy and weighs
+            only 2.4 kg. Lights integrated into the frame give you always-on
+            visibility day and night.
+          </p>
+        </div>
+
+        <div class="details__row details__row--third">
+          <a
+            class="details__image-link"
+            href="/src/images/image%2011.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open hydraulic disc brakes image"
+          >
+            <img
+              src="/layout_landing-page/assets/image%2011-YQKOc3O8.webp"
+              alt="MYBIKE hydraulic disc brakes"
+              loading="lazy"
+            />
+          </a>
+
+          <a
+            class="details__image-link"
+            href="/src/images/image%2010.webp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open lightweight frame image"
+          >
+            <img
+              src="/layout_landing-page/assets/image%2010-BfpCyGaP.webp"
+              alt="MYBIKE lightweight frame"
+              loading="lazy"
+            />
+          </a>
+        </div>
+
+        <div class="details__copy">
+          <h3 class="details__copy-title">
+            Hydraulic disc brakes &amp; Lightweight
+          </h3>
+          <p class="details__copy-description">
+            Brakes with total stopping power the second you make contact. The
+            removable battery has up to 70km battery autonomy and weighs only
+            2.4 kg. Lights integrated into the frame give you always-on
+            visibility day and night.
+          </p>
+        </div>
+
+        <a class="details__button" href="#contacts">Explore</a>
+      </section>
+
+      <section class="contacts" id="contacts">
+        <h2 class="contacts__title">Contact us</h2>
+
+        <div class="contacts__content">
+          <form
+            class="contacts__form"
+            onsubmit="this.reset(); return false;"
+          >
+            <input
+              class="contacts__input"
+              type="text"
+              name="name"
+              placeholder="e.g. Alex Smith"
+              aria-label="Name"
+              required
+            />
+
+            <input
+              class="contacts__input"
+              type="email"
+              name="email"
+              placeholder="e.g. alex@email.com"
+              aria-label="Email"
+              required
+            />
+
+            <textarea
+              class="contacts__message"
+              name="message"
+              placeholder="Tell us what you are looking for"
+              aria-label="Message"
+              required
+            ></textarea>
+
+            <button class="contacts__button" type="submit">Send</button>
+          </form>
+
+          <div class="contacts__info">
+            <div class="contacts__item">
+              <p class="contacts__label">Phone</p>
+              <a class="contacts__value" href="tel:+12345555555">
+                +1 234 5555-55-55
+              </a>
+            </div>
+
+            <div class="contacts__item">
+              <p class="contacts__label">Email</p>
+              <a class="contacts__value" href="mailto:hello@miami.com">
+                hello@miami.com
+              </a>
+            </div>
+
+            <div class="contacts__item">
+              <p class="contacts__label">Address</p>
+              <a
+                class="contacts__value contacts__address"
+                href="https://www.google.com/maps/search/?api=1&query=400+First+Ave%2C+Suite+700%2C+Minneapolis%2C+MN+55401"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                400 first ave.<br />
+                suite 700<br />
+                Minneapolis, MN 55401
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <img
+        class="footer__image"
+        src="/layout_landing-page/assets/footer-bike-CidVVnku.webp"
+        alt="MYBIKE city bicycle"
+        loading="lazy"
+      />
+    </footer>
+
+  </body>
+</html>
